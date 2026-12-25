@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<html lang="en">
 
 <head>
   <meta charset="UTF-8">
@@ -45,18 +46,7 @@
 
   <!-- CONTACTS -->
 
- <div id="footer"><footer>
-
-  <address class="contacts">
-
-    Via Mazzanti 4, IT-37050 Verona <a href="#">mail@29palms.it</a> +39 3911770000 Opening Hours: Thu–Sat 2–6 PM and by Appointment <a href="#">Instagram</a> <a href="#">Newsletter</a>
-
-  </address>
-
-  <p class="title bottom-title"><a class="black-hover" href="/29palms">29 Palms</a></p>
-
-</footer>
-</div>
+ <div id="footer"></div>
 
 <script>
   fetch("/29palms/footer.html")
@@ -71,9 +61,8 @@
       const content = document.querySelector(".exhibition");
 
       function updateSpacing() {
-       const bodyPadding = parseFloat(getComputedStyle(document.body).paddingBottom);
-
-content.style.paddingBottom = (footer.offsetHeight + 20 - bodyPadding) + "px";
+        const bodyPadding = parseFloat(getComputedStyle(document.body).paddingBottom);
+        content.style.paddingBottom = (footer.offsetHeight + 20 - bodyPadding) + "px";
       }
 
       updateSpacing();
@@ -81,7 +70,6 @@ content.style.paddingBottom = (footer.offsetHeight + 20 - bodyPadding) + "px";
     })
     .catch(error => console.error(error));
 </script>
-
 
 
 
