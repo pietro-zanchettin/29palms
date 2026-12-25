@@ -66,17 +66,19 @@
 
   <!-- CONTACTS -->
 
-  <footer>
+ <div id="footer"></div>
 
-    <address class="contacts">
-
-      Via Mazzanti 4, IT-37050 Verona <a href="#">mail@29palms.it</a> +39 3911770000 Opening Hours: Thu–Sat 2–6 PM and by Appointment <a href="#">Instagram</a> <a href="#">Newsletter</a>
-
-    </address>
-
-    <p class="title bottom-title"><a class="black-hover" href="/29palms">29 Palms</a></p>
-
-  </footer>
+<script>
+  fetch("/29palms/footer.html")
+    .then(response => {
+      if (!response.ok) throw new Error("Footer not found");
+      return response.text();
+    })
+    .then(data => {
+      document.getElementById("footer").innerHTML = data;
+    })
+    .catch(error => console.error(error));
+</script>
 
 
 
