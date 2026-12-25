@@ -1,3 +1,4 @@
+<style>
     /* GENERAL */
 
     * {
@@ -103,12 +104,9 @@
 
     @media screen and (max-width: 700px) {
 
-          body {
-    padding: 5px;
-  }
-
       .content {
         padding-top: calc(50vh - 14px);
       }
 
     }
+  </style>
