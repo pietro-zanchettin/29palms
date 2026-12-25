@@ -127,6 +127,7 @@ footer {
 
   .content {
     padding-top: calc(50vh - 14px);
+    padding-bottom: 60px;
   }
 
 }
