@@ -71,7 +71,9 @@
       const content = document.querySelector(".exhibition");
 
       function updateSpacing() {
-        content.style.paddingBottom = (footer.offsetHeight + 10) + "px";
+       const bodyPadding = parseFloat(getComputedStyle(document.body).paddingBottom);
+
+content.style.paddingBottom = (footer.offsetHeight + 20 - bodyPadding) + "px";
       }
 
       updateSpacing();
