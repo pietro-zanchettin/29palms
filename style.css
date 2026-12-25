@@ -1,66 +1,114 @@
-body {
-    font-family: "Times New Roman", Times, serif;
-    font-weight: 100;
-    color: #000;
-    font-size: 11pt;
-    background-color: #fefefe;
-    margin: 0;
-    padding: 2rem;
-    line-height: 1.6;
-	
-}
-body a:link,
-body a:visited {
-    color: #000;           /* nero per link normali e visitati */
-    text-decoration: none; /* niente sottolineatura */
-}
+    /* GENERAL */
 
-body a:hover {
-    color: #888;           /* grigio quando ci passi sopra */
-    text-decoration: none; /* niente sottolineatura anche in hover */
-}
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-body a:active {
-    color: #000;           /* opzionale: resta nero mentre clicchi */
-}
+    body {
+      font-family: "Times New Roman", Times, serif;
+      font-size: 14px;
+      line-height: 1.15;
+      background: #ffffff;
+      color: #000000;
+      padding: 0 10px 5px 20px;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      min-height: 100dvh;
+    }
 
-header {
-    margin-bottom: 3rem;
-}
 
-h1 {
-    font-size: 11pt;
-    font-weight: normal;
-}
+    /* HEADER */
 
-h2 {
-    font-size: 11pt;
-    margin-top: 1.5rem;
-}
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      padding: 5px 10px 5px 20px;
+      background: #ffffff;
+    }
 
-.current, .past {
-    margin-bottom: 1.5rem;
-}
+    .title {
+      font-family: Helvetica, Arial, sans-serif;
+      font-size: 13px;
+      font-weight: bold;
+      line-height: 1;
+      text-align: center;
+      margin-top: 0;
+    }
 
-ul {
-    list-style: none;
-    padding: 0;
-}
 
-ul li {
-    margin-bottom: 1rem;
-}
+    /* MAIN CONTENT */
 
-p {
-    margin: 0;
-    padding: 0;
-}
+    .content {
+      padding-top: calc(50vh - 11px);
+      padding-bottom: 70px;
+    }
 
-footer {
-    margin-top: 3rem;
-}
+    .block:not(:last-child) {
+      margin-bottom: 16px;
+    }
 
-footer a {
-    text-decoration: none;
-    color: #000;
-}
+    .label,
+    .opening {
+      font-family: Helvetica, Arial, sans-serif;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+
+    /* CONTACTS */
+
+    footer {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 5px 10px 0 20px;
+      background: #fff;
+    }
+
+    .contacts {
+      text-align: center;
+      font-style: normal;
+    }
+
+    .bottom-title {
+      line-height: 1.15;
+      margin: 0 0 5px;
+    }
+
+
+    /* LINKS */
+
+    a {
+      color: #000000;
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: #7f7f7f;
+    }
+
+    a.black-hover,
+    a.black-hover:hover {
+      color: #000000;
+    }
+
+
+    /* MOBILE */
+
+  body {
+    padding: 5px;
+  }
+
+    @media screen and (max-width: 700px) {
+
+      .content {
+        padding-top: calc(50vh - 14px);
+      }
+
+    }
