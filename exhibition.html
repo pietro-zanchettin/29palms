@@ -23,7 +23,7 @@
 
   <!-- MAIN CONTENT -->
 
-  <main class="content exhibition">
+  <main class="content">
 
     <!-- CURRENT EXHIBITION -->
 
@@ -58,7 +58,7 @@
       document.getElementById("footer").innerHTML = data;
 
       const footer = document.querySelector("footer");
-      const content = document.querySelector(".exhibition");
+      const content = document.querySelector(".content");
 
       function updateSpacing() {
         const bodyPadding = parseFloat(getComputedStyle(document.body).paddingBottom);
