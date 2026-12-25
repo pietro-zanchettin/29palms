@@ -68,6 +68,17 @@
     })
     .then(data => {
       document.getElementById("footer").innerHTML = data;
+
+      const footer = document.querySelector("footer");
+      const content = document.querySelector(".content");
+
+      function updateSpacing() {
+        const bodyPadding = parseFloat(getComputedStyle(document.body).paddingBottom);
+        content.style.paddingBottom = (footer.offsetHeight + 20 - bodyPadding) + "px";
+      }
+
+      updateSpacing();
+      window.addEventListener("resize", updateSpacing);
     })
     .catch(error => console.error(error));
 </script>
