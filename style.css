@@ -28,7 +28,7 @@ header {
   left: 0;
   right: 0;
   padding: 5px 10px 5px 20px;
-  background: #ffffff;
+  background: transparent;
 }
 
   .title {
@@ -59,6 +59,16 @@ header {
     font-weight: bold;
   }
 
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+img:not(:first-child) {
+  margin-top: 10px;
+}
+
 
   /* CONTACTS */
 
@@ -68,7 +78,7 @@ footer {
   left: 0;
   right: 0;
   padding: 5px 10px 0 20px;
-  background: #fff;
+  background: transparent;
 }
 
   .contacts {
