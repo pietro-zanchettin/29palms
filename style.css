@@ -45,7 +45,7 @@ header {
 
   .content {
     padding-top: calc(50vh - 11px);
-    padding-bottom: 70px;
+    padding-bottom: 50px;
   }
 
   .block:not(:last-child) {
