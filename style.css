@@ -12,7 +12,7 @@
     line-height: 1.15;
     background: #ffffff;
     color: #000000;
-    padding: 0 10px 5px 20px;
+    padding: 5px 10px 5px 20px;
     display: flex;
     flex-direction: column;
     min-height: 100vh;
@@ -22,14 +22,14 @@
 
   /* HEADER */
 
-  header {
-    position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    padding: 5px 10px 5px 20px;
-    background: #ffffff;
-  }
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 5px 10px 5px 20px;
+  background: #ffffff;
+}
 
   .title {
     font-family: Helvetica, Arial, sans-serif;
@@ -62,14 +62,14 @@
 
   /* CONTACTS */
 
-  footer {
-    position: fixed;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    padding: 5px 10px 0 20px;
-    background: #fff;
-  }
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 5px 10px 0 20px;
+  background: #fff;
+}
 
   .contacts {
     text-align: center;
@@ -101,19 +101,22 @@
 
   /* MOBILE */
 
-  @media screen and (max-width: 700px) {
+ @media screen and (max-width: 700px) {
 
-    body {
-      padding: 5px;
-    }
-
-    header,
-    footer {
-      padding: 5px;
-    }
-
-    .content {
-      padding-top: calc(50vh - 14px);
-    }
-
+  body {
+    padding: 10px;
   }
+
+  header {
+    padding: 5px 10px;
+  }
+
+  footer {
+    padding: 5px 10px 0;
+  }
+
+  .content {
+    padding-top: calc(50vh - 14px);
+  }
+
+}
