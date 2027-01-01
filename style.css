@@ -100,7 +100,7 @@ footer {
   flex-wrap: wrap;
   justify-content: center;
   column-gap: 14px;
-  row-gap: 4px;
+  row-gap: 0;
   font-style: normal;
 }
 
