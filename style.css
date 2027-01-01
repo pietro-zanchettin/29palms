@@ -52,19 +52,24 @@ header {
     margin-bottom: 16px;
   }
 
+.label, .opening {
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.label {
+  display: inline;
+  margin-right: 3px;
+}
+
 .artists {
-  display: flex;
+  display: inline-flex;
   flex-wrap: wrap;
   column-gap: 14px;
   row-gap: 4px;
+  vertical-align: top;
 }
-
-  .label,
-  .opening {
-    font-family: Helvetica, Arial, sans-serif;
-    font-size: 13px;
-    font-weight: bold;
-  }
 
 img {
   display: block;
