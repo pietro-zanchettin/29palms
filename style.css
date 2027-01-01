@@ -45,6 +45,8 @@ header {
 
   .content {
     padding-top: calc(50vh - 11px);
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
   }
 
 
