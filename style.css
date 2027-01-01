@@ -126,6 +126,10 @@ footer {
     color: #000000;
   }
 
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
 
   /* MOBILE */
 
