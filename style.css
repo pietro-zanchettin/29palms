@@ -72,6 +72,8 @@ img:not(:first-child) {
 
   /* CONTACTS */
 
+/* CONTACTS */
+
 footer {
   position: fixed;
   bottom: 0;
@@ -81,15 +83,19 @@ footer {
   background: transparent;
 }
 
-  .contacts {
-    text-align: center;
-    font-style: normal;
-  }
+.contacts {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  column-gap: 14px;
+  row-gap: 4px;
+  font-style: normal;
+}
 
-  .bottom-title {
-    line-height: 1.15;
-    margin: 0 0 5px;
-  }
+.bottom-title {
+  line-height: 1.15;
+  margin: 0 0 5px;
+}
 
 
   /* LINKS */
